@@ -21,7 +21,7 @@ export default function ServiciosPage() {
       <section className="relative pt-20 pb-16 px-6 overflow-hidden">
         <div className="max-w-5xl mx-auto text-center relative z-10">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-orange-500/10 border border-orange-500/20 text-orange-300 text-xs font-mono font-medium mb-6">
-            <FileText className="h-4 w-4" /> {lang === 'es' ? 'SERVICIOS & TARIFARIO TRANSPARENTE' : 'TRANSPARENT SERVICES & PRICING'}
+            <FileText className="h-4 w-4" /> {lang === 'es' ? 'SERVICIOS & MODALIDADES DE ENGAGEMENT' : 'SERVICES & ENGAGEMENT MODELS'}
           </div>
           
           <h1 className="text-4xl sm:text-6xl font-headline font-bold text-white mb-6 leading-tight">
@@ -45,16 +45,18 @@ export default function ServiciosPage() {
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6 border-b border-white/10 pb-6">
             <div>
               <span className="text-xs font-mono text-cyan-400 font-bold uppercase tracking-widest">
-                {lang === 'es' ? '[ PRECIO FIJO CERRADO ]' : '[ FIXED-PRICE ENGAGEMENT ]'}
+                {lang === 'es' ? '[ EVALUACIÓN & AUDITORÍA TÉCNICA ]' : '[ TECHNICAL AUDIT & EVALUATION ]'}
               </span>
               <h2 className="text-2xl sm:text-3xl font-headline font-bold text-white mt-1">
                 {lang === 'es' ? 'FASE 1: Vibe Audit & Architectural Blueprint' : 'PHASE 1: Vibe Audit & Architectural Blueprint'}
               </h2>
             </div>
             <div className="text-left md:text-right">
-              <div className="text-2xl font-bold font-mono text-cyan-400">$2,500 – $3,500 USD</div>
+              <div className="text-xl sm:text-2xl font-bold font-mono text-cyan-400">
+                {lang === 'es' ? 'Bajo Cotización Previa' : 'Custom Scoped Scope'}
+              </div>
               <div className="text-xs text-muted-foreground">
-                {lang === 'es' ? 'Startups Beta desde $185 – $350 USD' : 'Beta Startups starting at $185 – $350 USD'}
+                {lang === 'es' ? 'Startups Beta, Escala y Enterprise' : 'Beta Startups, Growth & Enterprise'}
               </div>
               <div className="text-xs font-mono text-cyan-300">
                 {lang === 'es' ? 'Duración: 3 a 5 Días Laborables' : 'Timeline: 3 to 5 Business Days'}
@@ -134,9 +136,11 @@ export default function ServiciosPage() {
               </h2>
             </div>
             <div className="text-left md:text-right">
-              <div className="text-2xl font-bold font-mono text-orange-400">$8,000 – $90,000 USD</div>
+              <div className="text-xl sm:text-2xl font-bold font-mono text-orange-400">
+                {lang === 'es' ? 'A Medida por Hitos' : 'Milestone-Based Scope'}
+              </div>
               <div className="text-xs text-muted-foreground">
-                {lang === 'es' ? 'Según escala de proyecto' : 'Based on project complexity'}
+                {lang === 'es' ? 'Presupuesto cerrado según escala' : 'Fixed budget according to scale'}
               </div>
               <div className="text-xs font-mono text-orange-300">
                 {lang === 'es' ? 'Duración: 2 a 8 Semanas' : 'Timeline: 2 to 8 Weeks'}
@@ -206,14 +210,17 @@ export default function ServiciosPage() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 p-4 rounded-xl bg-white/5 border border-white/5 text-xs text-muted-foreground mb-8">
-            <div>
-              <strong>{lang === 'es' ? 'Startup / MVP Comercial:' : 'Startup / Commercial MVP:'}</strong> $8k – $15k USD
+            <div className="flex flex-col gap-1">
+              <strong className="text-white">{lang === 'es' ? 'Startup / MVP Comercial' : 'Startup / Commercial MVP'}</strong>
+              <span>{lang === 'es' ? 'Extracción, hardening y primer despliegue cloud' : 'Extraction, hardening & first cloud deploy'}</span>
             </div>
-            <div>
-              <strong>{lang === 'es' ? 'SaaS Growth / Mediana:' : 'Growth SaaS / Mid-Market:'}</strong> $18k – $35k USD
+            <div className="flex flex-col gap-1">
+              <strong className="text-white">{lang === 'es' ? 'SaaS Growth / Mediana' : 'Growth SaaS / Mid-Market'}</strong>
+              <span>{lang === 'es' ? 'Multi-tenant, alta disponibilidad y microservicios' : 'Multi-tenant, high availability & microservices'}</span>
             </div>
-            <div>
-              <strong>{lang === 'es' ? 'Enterprise / B2G:' : 'Enterprise / B2G:'}</strong> $40k – $90k USD
+            <div className="flex flex-col gap-1">
+              <strong className="text-white">{lang === 'es' ? 'Enterprise / B2G' : 'Enterprise / B2G'}</strong>
+              <span>{lang === 'es' ? 'Infraestructura soberana, cumplimiento y SLA crítico' : 'Sovereign infra, compliance & mission-critical SLA'}</span>
             </div>
           </div>
 
@@ -236,8 +243,11 @@ export default function ServiciosPage() {
               </h2>
             </div>
             <div className="text-left md:text-right">
-              <div className="text-2xl font-bold font-mono text-blue-400">
-                {lang === 'es' ? '$2,500 – $25,000 USD/mes' : '$2,500 – $25,000 USD/mo'}
+              <div className="text-xl sm:text-2xl font-bold font-mono text-blue-400">
+                {lang === 'es' ? 'Retainer Continuo' : 'Continuous Retainer'}
+              </div>
+              <div className="text-xs text-muted-foreground">
+                {lang === 'es' ? 'Acuerdo mensual según nivel de SLA' : 'Monthly tier based on SLA level'}
               </div>
               <div className="text-xs font-mono text-blue-300">
                 {lang === 'es' ? 'Duración: Continuo' : 'Timeline: Ongoing'}
