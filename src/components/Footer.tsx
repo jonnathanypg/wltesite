@@ -41,8 +41,8 @@ export function Footer() {
             </h3>
             <p className="text-sm text-muted-foreground leading-relaxed max-w-sm">
               {lang === "es"
-                ? "Convertimos MVPs de Vibe Coding en infraestructura enterprise. Reingeniería con IA, seguridad y despliegues en semanas."
-                : "We turn Vibe Coding MVPs into enterprise infrastructure. AI-driven re-engineering, security, and deployment in weeks."}
+                ? "R&D Lab y Agencia Forward Deployed. Convertimos investigación en IA y visión tecnológica en infraestructura de producción robusta y rentable."
+                : "R&D Lab & Forward Deployed Agency. We turn AI research and technological vision into robust, profitable production infrastructure."}
             </p>
 
             {/* Contact badges */}
