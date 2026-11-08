@@ -1,3 +1,13 @@
+# ============================================================
+# PHUSION PASSENGER OPTIMIZATIONS (Hostinger CloudLinux)
+# ============================================================
+PassengerMinInstances 1
+PassengerMaxInstances 1
+PassengerPoolIdleTime 300
+
+SetEnv UV_THREADPOOL_SIZE 1
+SetEnv TOKIO_WORKER_THREADS 1
+
 RewriteEngine On
 
 # Ensure HTTPS
