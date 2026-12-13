@@ -1,0 +1,26 @@
+{
+  "mcp_version": "2025-03-26",
+  "server_name": "weblifetech_com-mcp",
+  "transport": "browser-static-manifest",
+  "site_origin": "https://weblifetech.com",
+  "public_routes": [
+    "https://weblifetech.com/",
+    "https://weblifetech.com/lab",
+    "https://weblifetech.com/agency",
+    "https://weblifetech.com/servicios",
+    "https://weblifetech.com/contacto",
+    "https://weblifetech.com/tools/auditwlt",
+    "https://weblifetech.com/calificar"
+  ],
+  "legal_routes": [],
+  "tools": [
+    {
+      "name": "mcp.get_public_routes",
+      "description": "Return verified public and legal URLs for weblifetech.com.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  ]
+}

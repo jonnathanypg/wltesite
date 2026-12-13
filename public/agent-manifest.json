@@ -1,0 +1,67 @@
+{
+  "$schema": "https://cognizant-ai-labs.github.io/agentic-web/schemas/agent-manifest.v0.3.json",
+  "spec_version": "0.3",
+  "brand": "WEBLIFETECH | Del Chat de IA a Producción Enterprise",
+  "site": {
+    "name": "WEBLIFETECH | Del Chat de IA a Producción Enterprise",
+    "description": "Convertimos su MVP creado en Lovable, Replit, Bolt o Cursor en una infraestructura escalable, segura y lista para operar a nivel enterprise. Reingeniería con IA y despliegues en semanas.",
+    "homepage": "https://weblifetech.com"
+  },
+  "runtime": {
+    "execution_mode": "browser-client-side",
+    "requires_server": false
+  },
+  "llm_router": {
+    "byok_router": "https://api.otari.ai/api/v1",
+    "mock": false
+  },
+  "networks": [
+    {
+      "id": "weblifetech_com_network",
+      "name": "WEBLIFETECH | Del Chat de IA a Producción Enterprise Agent Network",
+      "front_man": "weblifetech_com_concierge",
+      "front_agent": "weblifetech_com_concierge",
+      "hocon": "/networks/site.network.json",
+      "definition": "/networks/site.network.json",
+      "mcp": "/agent-mcp.json",
+      "description": "Convertimos su MVP creado en Lovable, Replit, Bolt o Cursor en una infraestructura escalable, segura y lista para operar a nivel enterprise. Reingeniería con IA y despliegues en semanas.",
+      "sample_queries": [
+        "What products or services does WEBLIFETECH | Del Chat de IA a Producción Enterprise offer?",
+        "Share the official public and legal links for weblifetech.com.",
+        "How can I contact or get started with WEBLIFETECH | Del Chat de IA a Producción Enterprise?"
+      ]
+    }
+  ],
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "descriptor": "/agent-mcp.json"
+  },
+  "peer_policy": {
+    "mode": "closed",
+    "consent_required_for_external_dispatch": true
+  },
+  "allowed_peers": [
+    "https://weblifetech.com"
+  ],
+  "security": {
+    "consent_required_for_external_dispatch": true,
+    "pii_shield_enabled": true,
+    "audit_hash_chain": "SHA-256",
+    "identity_algorithm": "ECDSA-P256-SHA256"
+  },
+  "trust_signature": {
+    "algorithm": "ECDSA-P256-SHA256",
+    "fingerprint": "c2f1a006ccfad81e",
+    "publicKeyJwk": {
+      "kty": "EC",
+      "key_ops": [
+        "verify"
+      ],
+      "ext": true,
+      "crv": "P-256",
+      "x": "UVHiAoTmlsbGG4mSxANlCs73A9jOXaLqDozsfQJMhyM",
+      "y": "QESgre6hwBdzy5R-9iLQ5CAv5XM_iIUzbdo7-13ci38"
+    },
+    "signature": "9UbyU0xTSZ6JhfWZb5pnYWC0r5Z5HYqpI+CsoqlGz7DwL6tu8WRcDl/1Q27sA2P7RqZoXi5ucUkEORzwaDwmQA=="
+  }
+}
