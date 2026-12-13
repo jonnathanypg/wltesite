@@ -39,3 +39,12 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
         Header set Access-Control-Allow-Methods "GET, OPTIONS"
     </FilesMatch>
 </IfModule>
+
+# AWTI Open Agentic Web CORS & Edge Cache Headers
+<IfModule mod_headers.c>
+    <FilesMatch "^(agent-manifest\.json|agent-mcp\.json|site\.network\.json|llms\.txt)$">
+        Header set Access-Control-Allow-Origin "*"
+        Header set Access-Control-Allow-Methods "GET, OPTIONS"
+        Header set Cache-Control "public, max-age=3600, stale-while-revalidate=86400"
+    </FilesMatch>
+</IfModule>
